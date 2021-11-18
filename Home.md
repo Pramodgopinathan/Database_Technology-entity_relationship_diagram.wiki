@@ -4,5 +4,5 @@ An entity relationship diagram (ERD), also known as an entity relationship model
 
 ## Requirement
 
-
+![](https://github.com/Pramodgopinathan/entity-relationship-diagram/blob/main/ERD.PNG)
 
