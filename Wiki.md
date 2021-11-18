@@ -12,3 +12,6 @@ Click [here](https://github.com/Pramodgopinathan/entity-relationship-diagram/blo
 ## ERD Diagram
 ![](https://github.com/Pramodgopinathan/entity-relationship-diagram/blob/main/ERD.PNG)
 
+## SQL - Insert data into each table
+
+## SQL - Select data to display the record
